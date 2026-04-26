@@ -1,0 +1,17 @@
+[project]
+name = "quantum-n-body"
+version = "0.1.0"
+description = "Quantum N-body gravitational system — Schrödinger meets Newton"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
